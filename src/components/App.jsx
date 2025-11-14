@@ -44,7 +44,7 @@ function App() {
                 caixaFonte='uppercase'
                 pesoFonte='font-semibold'
                 efeitoSobre='hover:text-yellow-500'
-                
+
               />
             </Item>
             <Item>
@@ -73,16 +73,29 @@ function App() {
           corFundo='bg-black'
           altura='h-[37.5rem]'
           espacamento='px-50'
+          modeloCaixa="flex"
+          corTexto='text-white'
         >
-          <Box>
-            <Heading>
-              <Drawer />
+          <Box
+            largura='w-[50%]'
+          >
+            <Heading
+            tamanhoFonte='text-[4rem]'
+            pesoFonte='font-bold'
+            >
+              Bicicletas feitas sob medidas<Drawer texto=' . ' corTexto='text-yellow-500' />
             </Heading>
-            <Paragraph />
+            <Paragraph 
+            fonte='Bicicletas elétricas de alta precisão e qualidade, feitas sob medida para você. Explore o mundo na sua velocidade com a Bikcraft. nossa!'
+            />
             <Button />
           </Box>
-          <Box>
-            <Image />
+          <Box
+            largura='w-[50%]'
+          >
+            <Image
+              fonte='https://www.origamid.com/projetos/bikcraft/img/fotos/introducao.jpg'
+            />
           </Box>
         </Section>
       </Main>

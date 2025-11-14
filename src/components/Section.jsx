@@ -1,10 +1,12 @@
 
-const Section = ({ children, corFundo, altura, espacamento }) => {
+const Section = ({ children, corFundo, altura, espacamento, modeloCaixa, corTexto}) => {
 
   const style = `
     ${corFundo}
+    ${corTexto}
     ${altura}
     ${espacamento}
+    ${modeloCaixa}
   `;
 
   return (
